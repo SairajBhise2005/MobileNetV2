@@ -1,0 +1,9 @@
+# Core dependencies for MobileNetV2 sleep classification and face-detection
+numpy
+opencv-python
+tensorflow
+ultralytics
+mediapipe
+
+# Optional (if using GPU acceleration for TensorFlow):
+# tensorflow-gpu (for TF <=2.11; recent TensorFlow now includes GPU support in tensorflow)
